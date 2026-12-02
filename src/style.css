@@ -1,23 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-display: Georgia, serif;
-  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
-  --theme-primary: #b3262d;
-  --theme-primary-dark: #7f1720;
-  --theme-secondary: #fffaf7;
-  --theme-accent: #b3262d;
-  --theme-highlight: #d5a548;
-  --theme-background: #fffaf7;
+  --theme-primary: #b52f45;
+  --theme-primary-dark: #7f1d2d;
+  --theme-secondary: #fffaf3;
+  --theme-accent: #d2a24c;
+  --theme-highlight: #e2bd70;
+  --theme-background: #fffaf5;
   --theme-surface: #ffffff;
-  --theme-surface-muted: #fff1ef;
-  --theme-text: #3a1519;
-  --theme-text-muted: #7b5252;
-  --theme-border: rgba(127, 23, 32, .14);
+  --theme-surface-muted: #f2f7f2;
+  --theme-evergreen-dark: #123b32;
+  --theme-text: #351820;
+  --theme-text-muted: #76575a;
+  --theme-border: rgba(127, 29, 45, .15);
   font-family: var(--font-sans);
   color: var(--theme-text);
   background: var(--theme-background);
@@ -48,13 +49,13 @@ button { font: inherit; }
 [class*="bg-[#172536]/70"],
 [class*="bg-[#172536]/60"],
 [class*="bg-[#172536]/80"] { background-color: var(--theme-surface) !important; }
-[class~="bg-[#152331]"] { background-color: var(--theme-surface-muted) !important; }
+[class~="bg-[#152331]"] { background-color: #f7f0e7 !important; }
 [class~="bg-[#1b2c3b]"],
 [class~="bg-[#203747]"],
 [class~="bg-[#244454]"],
-[class~="bg-[#2b4654]"] { background-color: #fff0ee !important; }
-[class~="bg-[#09111a]"] { background-color: color-mix(in srgb, var(--theme-primary-dark) 86%, #000) !important; }
-[class*="bg-[#09111a]/80"] { background-color: rgba(58, 21, 25, .42) !important; }
+[class~="bg-[#2b4654]"] { background-color: var(--theme-surface-muted) !important; }
+[class~="bg-[#09111a]"] { background-color: var(--theme-evergreen-dark) !important; }
+[class*="bg-[#09111a]/80"] { background-color: rgba(18, 59, 50, .46) !important; }
 [class~="bg-[#d6b975]"] { background-color: var(--theme-surface-muted) !important; }
 [class~="text-[#f7f3ea]"],
 [class~="text-[#fff8e9]"],
