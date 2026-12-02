@@ -57,7 +57,7 @@ defineExpose({ isOpening, open })
     v-model="isOpening"
     :dismissible="false"
     :show-close="false"
-    panel-class="max-w-6xl !rounded-3xl !border-[#b3262d]/20 !bg-white !p-6 !shadow-2xl md:!p-10"
+    panel-class="max-w-6xl !rounded-3xl !border-[#78c8f2]/25 !bg-[#10243b] !p-6 !shadow-2xl md:!p-10"
   >
     <div class="mx-auto flex min-h-full max-w-6xl flex-col justify-center">
       <div class="mb-8 flex items-start justify-between">
