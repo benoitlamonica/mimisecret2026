@@ -1,4 +1,4 @@
 export const adventConfig = {
-  startDate: '2026-10-28',
-  endDate: '2026-11-01',
+  startDate: '2026-12-01',
+  endDate: '2026-12-24',
 } as const

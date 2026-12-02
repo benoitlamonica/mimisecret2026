@@ -14,6 +14,7 @@ export const rewardCodes: RewardCode[] = [
   { code: 'LUTINENPAUSE', points: 50 },
   { code: 'GREL0TFOLLE', points: 50 },
   { code: 'NEIGESURPRISE', points: 50 },
+  { code: 'MIMI2026', points: 30 },
 ]
 
 export const rewardCodeHints = [

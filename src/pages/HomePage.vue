@@ -4,7 +4,6 @@ import AppHeader from '@/components/AppHeader.vue'
 import CardDetailModal from '@/components/CardDetailModal.vue'
 import UiButton from '@/components/UiButton.vue'
 import UiCard from '@/components/UiCard.vue'
-import { rewardCodeHints } from '@/config/codes'
 import { exempleCards, rarityDetails, type Card } from '@/data/cards'
 
 const selectedCard = ref<Card | null>(null)
@@ -58,26 +57,6 @@ const selectedCard = ref<Card | null>(null)
                 <div class="flex items-end justify-between border-t border-[#e4c67d]/20 pt-4 text-left"><span class="text-[9px] uppercase tracking-widest text-[#aebdc2]">Cartes à collectionner</span><span class="font-display text-2xl text-[#e4c67d]">✦</span></div>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="bg-[#152331] px-6 py-24 lg:px-10">
-        <div class="mx-auto max-w-7xl">
-          <div class="mb-10 max-w-2xl">
-            <p class="mb-3 text-xs font-bold uppercase tracking-[.3em] text-[#e2bd72]">Les murmures de Mimi</p>
-            <h2 class="font-display text-5xl text-[#fff8e9]">Des codes se cachent dans la neige.</h2>
-            <p class="mt-5 leading-relaxed text-[#9cafb6]">Certains mots de passe rapportent des points. Cherche les indices disséminés dans les pages, puis teste tes trouvailles dans les paramètres. Certains indices sont discrets : sélectionne les zones qui semblent étrangement silencieuses. Chaque code ne fonctionne qu’une seule fois.</p>
-          </div>
-          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <p
-              v-for="(hint, index) in rewardCodeHints"
-              :key="hint"
-              class="secret-hint rounded-2xl border border-[#e2bd72]/20 bg-[#172536] p-5 text-sm leading-relaxed"
-            >
-              <span class="mb-3 block font-display text-2xl text-[#e2bd72]">✦ {{ String(index + 1).padStart(2, '0') }}</span>
-              {{ hint }}
-            </p>
           </div>
         </div>
       </section>
