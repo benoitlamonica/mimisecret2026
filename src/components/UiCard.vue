@@ -61,7 +61,7 @@ const style = () => rarityStyles[props.card.rarity]
     :aria-label="mystery ? `Carte ${card.rarity.toLocaleLowerCase()} verrouillée` : `Voir la carte ${card.name}`"
   >
     <div
-      :class="[style().glow, `bg-linear-to-br ${style().frame}`, { 'opacity-35 grayscale': disabled && !mystery, 'group-hover:-translate-y-2': !disabled }]"
+      :class="[style().glow, `bg-linear-to-br ${style().frame}`, { 'opacity-70 grayscale-[.15]': disabled && !mystery, 'group-hover:-translate-y-2': !disabled }]"
       class="rounded-2xl p-1 transition duration-300"
     >
       <div class="ui-card__surface card-shine aspect-[.72] rounded-[.8rem] border border-black/20 bg-[#172536]">

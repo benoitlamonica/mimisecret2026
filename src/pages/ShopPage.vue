@@ -167,7 +167,7 @@ function completeScratch() {
           <div class="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-[#31576a]/40 blur-3xl"></div>
           <div class="relative">
             <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-[#e2bd72]">Le classique</p>
-            <h2 class="font-display text-3xl text-[#fff8e9]">Booster classique</h2>
+            <h2 class="font-display text-5xl text-[#fff8e9]">Booster classique</h2>
             <p class="mt-4 min-h-14 leading-relaxed text-[#9cafb6]">Cinq cartes avec une rareté garantie à partir de Rare.</p>
             <div class="mt-8 flex items-center justify-between gap-4">
               <span class="font-display text-3xl text-[#f2d58d]">{{ CLASSIC_BOOSTER_COST }} pts</span><UiButton
@@ -179,11 +179,11 @@ function completeScratch() {
             </div>
           </div>
         </article>
-        <article class="relative overflow-hidden rounded-2xl border border-[#e2bd72]/50 bg-linear-to-br from-[#4a3b2a] via-[#302b2d] to-[#172536] p-8">
-          <div class="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-[#e2bd72]/20 blur-3xl"></div>
+        <article class="relative overflow-hidden rounded-2xl border border-[#e2bd72]/50 bg-[#fff] p-8">
+          <div class="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-[#e2bd72]/10 blur-3xl"></div>
           <div class="relative">
             <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-[#f2d58d]">Le précieux</p>
-            <h2 class="font-display text-3xl text-[#fff8e9]">Booster spécial</h2>
+            <h2 class="font-display text-5xl text-[#fff8e9]">Booster spécial</h2>
             <p class="mt-4 min-h-14 leading-relaxed text-[#c5bca8]">Cinq cartes avec des chances renforcées sur les grandes raretés.</p>
             <div class="mt-8 flex items-center justify-between gap-4">
               <span class="font-display text-3xl text-[#f2d58d]">{{ SPECIAL_BOOSTER_COST }} pts</span><UiButton
@@ -205,7 +205,7 @@ function completeScratch() {
           <p class="secret-hint mt-4 max-w-xl text-sm leading-relaxed">Dans la boutique, un parfum de cacao attend peut-être entre deux tickets.</p>
         </div>
         <div class="grid gap-6 md:grid-cols-2">
-          <article class="relative overflow-hidden rounded-2xl border border-[#e2bd72]/40 bg-linear-to-br from-[#4c3525] to-[#172536] p-8">
+          <article class="relative overflow-hidden rounded-2xl border border-[#e2bd72]/40 bg-[#fff] p-8">
             <p class="text-xs font-bold uppercase tracking-[.25em] text-[#f2d58d]">Ticket points</p>
             <h3 class="mt-3 font-display text-4xl text-[#fff8e9]">Banco Mimi</h3>
             <p class="mt-3 leading-relaxed text-[#c5bca8]">De rien à 200 points, avec un jackpot très rare.</p>
@@ -218,7 +218,7 @@ function completeScratch() {
               </UiButton>
             </div>
           </article>
-          <article class="relative overflow-hidden rounded-2xl border border-[#8cb3bd]/40 bg-linear-to-br from-[#244454] to-[#172536] p-8">
+          <article class="relative overflow-hidden rounded-2xl border border-[#b3262d]/20 bg-[#fff7f5] p-8">
             <p class="text-xs font-bold uppercase tracking-[.25em] text-[#b8e4ed]">Ticket cartes</p>
             <h3 class="mt-3 font-display text-4xl text-[#fff8e9]">Carto Mimi</h3>
             <p class="mt-3 leading-relaxed text-[#b9d1d6]">Une carte aléatoire, de Commune à Extraordinaire.</p>

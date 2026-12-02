@@ -19,7 +19,9 @@ watch(isOpen, (open) => {
 })
 
 const title = () => props.ticketType === 'banco' ? 'Banco Mimi' : 'Carto Mimi'
-const accent = () => props.ticketType === 'banco' ? 'border-[#e2bd72] bg-[#a36b2e]' : 'border-[#8cb3bd] bg-[#31576a]'
+const accent = () => props.ticketType === 'banco'
+  ? 'border-[#d5a548] bg-[#fff7e6]'
+  : 'border-[#b3262d] bg-[#fff1ef]'
 </script>
 
 <template>
@@ -48,7 +50,7 @@ const accent = () => props.ticketType === 'banco' ? 'border-[#e2bd72] bg-[#a36b2
             v-if="reward.kind === 'card'"
             :card="reward.card"
             :rarity="reward.card.rarity"
-            class="h-full"
+            class="scratch-ticket__card h-full"
           />
         </ScratchTicket>
       </div>

@@ -57,7 +57,7 @@ defineExpose({ isOpening, open })
     v-model="isOpening"
     :dismissible="false"
     :show-close="false"
-    panel-class="max-w-6xl !rounded-none !border-0 !bg-transparent !p-0 !shadow-none"
+    panel-class="max-w-6xl !rounded-3xl !border-[#b3262d]/20 !bg-white !p-6 !shadow-2xl md:!p-10"
   >
     <div class="mx-auto flex min-h-full max-w-6xl flex-col justify-center">
       <div class="mb-8 flex items-start justify-between">
@@ -93,12 +93,12 @@ defineExpose({ isOpening, open })
           @pointercancel="handlePackPointerUp"
         >
           <div class="booster-pack__glow absolute -inset-12 rounded-full"></div>
-          <div class="booster-pack__body card-shine relative flex h-full flex-col justify-between bg-[#203747] p-6 text-center shadow-[0_20px_70px_rgba(0,0,0,.45)]">
+          <div class="booster-pack__body card-shine relative flex h-full flex-col justify-between p-6 text-center shadow-[0_20px_70px_rgba(127,23,32,.3)]">
             <span class="booster-pack__crimp booster-pack__crimp--top"></span>
-            <div class="booster-pack__seal absolute left-0 right-0 top-0 flex items-center justify-between px-4 py-2 text-[8px] uppercase tracking-[.2em] text-[#e2bd72]"><span>✦ Le Secret de Mimi</span><span class="booster-pack__tear-line">DÉCHIRER</span></div>
-            <div class="flex justify-between text-[9px] uppercase tracking-[.25em] text-[#e2bd72]"><span>Booster</span><span>✦</span></div>
-            <div><div class="mx-auto mb-4 grid h-28 w-28 place-items-center rounded-full border border-[#e2bd72]/40 text-7xl text-[#e2bd72]">✦</div><p class="font-display text-4xl text-[#fff8e9]">Le Secret</p><p class="mt-2 text-[10px] uppercase tracking-[.25em] text-[#93a7ae]">Collection d’hiver</p></div>
-            <div class="border-t border-[#e2bd72]/20 pt-3 text-[9px] uppercase tracking-widest text-[#93a7ae]">5 cartes à découvrir</div>
+            <div class="booster-pack__seal absolute left-0 right-0 top-0 flex items-center justify-between px-4 py-2 text-[8px] uppercase tracking-[.2em]"><span>✦ Le Secret de Mimi</span><span class="booster-pack__tear-line">DÉCHIRER</span></div>
+            <div class="booster-pack__edition flex justify-between text-[9px] uppercase tracking-[.25em]"><span>Booster</span><span>✦</span></div>
+            <div><div class="booster-pack__emblem mx-auto mb-4 grid h-28 w-28 place-items-center rounded-full text-7xl">✦</div><p class="booster-pack__title font-display text-4xl">Le Secret</p><p class="booster-pack__subtitle mt-2 text-[10px] uppercase tracking-[.25em]">Collection d’hiver</p></div>
+            <div class="booster-pack__count border-t pt-3 text-[9px] uppercase tracking-widest">5 cartes à découvrir</div>
             <span class="booster-pack__crimp booster-pack__crimp--bottom"></span>
           </div>
           <span class="booster-pack__scissors absolute -right-10 top-1/2 text-4xl text-[#f4d994]">✂</span>

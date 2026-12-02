@@ -139,13 +139,13 @@ const selectedCard = ref<Card | null>(null)
               <p class="text-[#d9c48e]">La Stellaire n’apparaît que lorsque tu as rassemblé toute la lumière. Complète la collection, et elle viendra enfin révéler le secret de Mimi.</p>
             </div>
           </div>
-          <div class="rounded-3xl border border-[#e2bd72]/25 bg-linear-to-br from-[#1b2c3b] to-[#101a26] p-8 shadow-[0_20px_80px_rgba(0,0,0,.25)]">
-            <p class="text-xs font-bold uppercase tracking-[.25em] text-[#e2bd72]">À retenir</p>
-            <ul class="mt-6 space-y-5 text-sm leading-relaxed text-[#b9c5cc]">
-              <li class="flex gap-3"><span class="text-[#e2bd72]">✦</span><span>Un booster gratuit pour chaque jour débloqué.</span></li>
-              <li class="flex gap-3"><span class="text-[#e2bd72]">✦</span><span>Une partie de chaque mini-jeu par jour débloqué.</span></li>
-              <li class="flex gap-3"><span class="text-[#e2bd72]">✦</span><span>Les points servent à acheter boosters, cartes et tickets.</span></li>
-              <li class="flex gap-3"><span class="text-[#e2bd72]">✦</span><span>La Stellaire est la récompense ultime de la collection complète.</span></li>
+          <div class="rounded-3xl border border-[#b3262d]/15 bg-white p-8 shadow-[0_20px_80px_rgba(127,23,32,.1)]">
+            <p class="text-xs font-bold uppercase tracking-[.25em] text-[#b3262d]">À retenir</p>
+            <ul class="mt-6 space-y-5 text-sm leading-relaxed text-[#7b5252]">
+              <li class="flex gap-3"><span class="text-[#b3262d]">✦</span><span>Un booster gratuit pour chaque jour débloqué.</span></li>
+              <li class="flex gap-3"><span class="text-[#b3262d]">✦</span><span>Une partie de chaque mini-jeu par jour débloqué.</span></li>
+              <li class="flex gap-3"><span class="text-[#b3262d]">✦</span><span>Les points servent à acheter boosters, cartes et tickets.</span></li>
+              <li class="flex gap-3"><span class="text-[#b3262d]">✦</span><span>La Stellaire est la récompense ultime de la collection complète.</span></li>
             </ul>
           </div>
         </div>

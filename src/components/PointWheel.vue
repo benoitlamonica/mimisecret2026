@@ -23,7 +23,10 @@ const wheelBackground = computed(() => {
   const separatorWidth = 0.8
   return `conic-gradient(${segments.value.map((segment) => {
     const separatorEnd = Math.min(segment.startAngle + separatorWidth, segment.endAngle)
-    return `#e2bd72 ${segment.startAngle}deg ${separatorEnd}deg, #31576a ${separatorEnd}deg ${segment.endAngle}deg`
+    const segmentColor = segment.index % 2 === 0
+      ? 'var(--theme-surface-muted)'
+      : 'var(--theme-surface)'
+    return `var(--theme-accent) ${segment.startAngle}deg ${separatorEnd}deg, ${segmentColor} ${separatorEnd}deg ${segment.endAngle}deg`
   }).join(', ')})`
 })
 
@@ -38,21 +41,21 @@ const emit = defineEmits<{
       class="relative mx-auto aspect-square w-full"
       style="--wheel-label-radius: clamp(100px, 35vw, 220px)"
     >
-      <span class="absolute -top-3 left-1/2 z-10 -translate-x-1/2 text-3xl text-[#f2d58d]">▼</span>
+      <span class="absolute -top-3 left-1/2 z-10 -translate-x-1/2 text-3xl text-[#b3262d]">▼</span>
       <div
         :style="{ transform: `rotate(${rotation}deg)`, background: wheelBackground }"
         :class="{ 'point-wheel--spinning': spinning }"
-        class="point-wheel relative h-full w-full overflow-hidden rounded-full border-8 border-[#e2bd72] shadow-[0_0_50px_rgba(226,189,114,.25)]"
+        class="point-wheel relative h-full w-full overflow-hidden rounded-full border-8 border-[#b3262d] shadow-[0_0_50px_rgba(179,38,45,.18)]"
       >
         <div
           v-for="segment in segments"
           :key="segment.index"
           :style="{ transform: `rotate(${segment.midpoint}deg) translateY(calc(-1 * var(--wheel-label-radius))) rotate(${-segment.midpoint}deg)` }"
-          class="pointer-events-none absolute left-1/2 top-1/2 flex w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center text-center text-[#fff8e9]"
+          class="pointer-events-none absolute left-1/2 top-1/2 flex w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center text-center text-[#3a1519]"
         >
           <span class="font-display text-sm font-bold leading-tight shadow-sm">{{ segment.points }} pts</span>
         </div>
-        <div class="absolute left-1/2 top-1/2 h-8 w-8 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-[#f2d58d] bg-[#172536]"></div>
+        <div class="absolute left-1/2 top-1/2 h-8 w-8 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-[#b3262d] bg-white"></div>
       </div>
     </div>
     <UiButton

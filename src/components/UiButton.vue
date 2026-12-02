@@ -13,9 +13,9 @@ const props = withDefaults(defineProps<{
 })
 
 const variantClasses: Record<Variant, string> = {
-  primary: 'bg-[#e6c77e] text-[#162330] shadow-[0_10px_30px_rgba(230,199,126,.2)] hover:bg-[#f4d994]',
-  secondary: 'border border-[#d6b975]/50 text-[#f2d58d] hover:bg-[#d6b975] hover:text-[#15202b]',
-  ghost: 'text-[#d9e3e5] underline decoration-[#e2bd72]/50 underline-offset-8 hover:text-[#f2d58d]',
+  primary: 'bg-[var(--theme-primary)] text-[var(--theme-secondary)] shadow-[0_10px_30px_rgba(179,38,45,.18)] hover:bg-[var(--theme-primary-dark)]',
+  secondary: 'border border-[var(--theme-primary)]/30 text-[var(--theme-primary)] hover:bg-[var(--theme-primary)] hover:text-[var(--theme-secondary)]',
+  ghost: 'text-[var(--theme-primary)] underline decoration-[var(--theme-primary)]/40 underline-offset-8 hover:text-[var(--theme-primary-dark)]',
 }
 
 const classes = () => variantClasses[props.variant]

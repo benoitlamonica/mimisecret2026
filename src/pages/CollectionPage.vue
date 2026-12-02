@@ -120,7 +120,7 @@ function confirmSellDuplicates() {
             >{{ count }} exemplaire{{ count > 1 ? 's' : '' }}</span>
             <span
               v-else
-              class="pointer-events-none absolute right-3 top-3 rounded-full bg-[#101a26]/80 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#71858e]"
+              class="pointer-events-none absolute right-3 top-3 rounded-full bg-[var(--theme-surface-muted)] px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[var(--theme-primary)]"
             >À découvrir</span>
           </div>
         </div>
