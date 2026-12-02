@@ -7,18 +7,17 @@
 }
 
 :root {
-  --theme-primary: #b52f45;
-  --theme-primary-dark: #7f1d2d;
-  --theme-secondary: #fffaf3;
-  --theme-accent: #d2a24c;
-  --theme-highlight: #e2bd70;
-  --theme-background: #fffaf5;
-  --theme-surface: #ffffff;
-  --theme-surface-muted: #f2f7f2;
-  --theme-evergreen-dark: #123b32;
-  --theme-text: #351820;
-  --theme-text-muted: #76575a;
-  --theme-border: rgba(127, 29, 45, .15);
+  --theme-primary: #78c8f2;
+  --theme-primary-dark: #3a83b5;
+  --theme-secondary: #f7fbff;
+  --theme-accent: #dff5ff;
+  --theme-highlight: #a9e3ff;
+  --theme-background: #071426;
+  --theme-surface: #10243b;
+  --theme-surface-muted: #163452;
+  --theme-text: #f1f7ff;
+  --theme-text-muted: #b8cbe0;
+  --theme-border: rgba(169, 227, 255, .2);
   font-family: var(--font-sans);
   color: var(--theme-text);
   background: var(--theme-background);
@@ -32,6 +31,68 @@ body { margin: 0; min-width: 320px; background: var(--theme-background); }
 button { font: inherit; }
 #nl-badge,
 #nl-badge-frame { display: none !important; }
+
+.magic-sky {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.magic-star {
+  position: absolute;
+  top: var(--star-top);
+  left: var(--star-left);
+  color: #ffffff;
+  font-size: var(--star-size);
+  line-height: 1;
+  opacity: .16;
+  text-shadow: 0 0 8px rgba(255,255,255,.8), 0 0 18px rgba(169,227,255,.55);
+  animation: magic-twinkle var(--star-duration) ease-in-out var(--star-delay) infinite;
+}
+
+.magic-sleigh {
+  position: absolute;
+  top: 17vh;
+  left: -5rem;
+  display: flex;
+  align-items: center;
+  color: var(--theme-primary);
+  opacity: .32;
+  white-space: nowrap;
+  will-change: transform;
+  animation: magic-float 4s ease-in-out infinite;
+}
+
+.magic-sleigh__trail {
+  margin-right: .4rem;
+  color: var(--theme-accent);
+  font-size: .75rem;
+  letter-spacing: .18em;
+}
+
+.magic-sleigh__icon {
+  font-size: 2rem;
+  filter: saturate(.75);
+}
+
+@keyframes magic-twinkle {
+  0%, 100% { opacity: .1; transform: scale(.75) rotate(0deg); }
+  50% { opacity: .48; transform: scale(1.15) rotate(18deg); }
+}
+
+@keyframes magic-float {
+  0%, 100% { margin-top: 0; }
+  50% { margin-top: -.45rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .magic-star,
+  .magic-sleigh { animation: none; }
+  .magic-sleigh { transform: none !important; }
+}
 
 .secret-hint {
   color: var(--theme-surface);
@@ -49,13 +110,15 @@ button { font: inherit; }
 [class*="bg-[#172536]/70"],
 [class*="bg-[#172536]/60"],
 [class*="bg-[#172536]/80"] { background-color: var(--theme-surface) !important; }
-[class~="bg-[#152331]"] { background-color: #f7f0e7 !important; }
+[class~="bg-[#152331]"] { background-color: var(--theme-surface-muted) !important; }
 [class~="bg-[#1b2c3b]"],
 [class~="bg-[#203747]"],
 [class~="bg-[#244454]"],
 [class~="bg-[#2b4654]"] { background-color: var(--theme-surface-muted) !important; }
-[class~="bg-[#09111a]"] { background-color: var(--theme-evergreen-dark) !important; }
-[class*="bg-[#09111a]/80"] { background-color: rgba(18, 59, 50, .46) !important; }
+[class~="bg-[#09111a]"] { background-color: #030b18 !important; }
+[class*="bg-[#09111a]/80"] { background-color: rgba(3, 11, 24, .76) !important; }
+[class~="bg-white"],
+[class~="bg-[#fff]"] { background-color: var(--theme-surface) !important; }
 [class~="bg-[#d6b975]"] { background-color: var(--theme-surface-muted) !important; }
 [class~="text-[#f7f3ea]"],
 [class~="text-[#fff8e9]"],
@@ -80,6 +143,13 @@ button { font: inherit; }
 [class~="text-[#e2bd72]"],
 [class~="text-[#f2d58d]"],
 [class~="text-[#d9c48e]"] { color: var(--theme-accent) !important; }
+[class~="text-[#7b5252]"] { color: var(--theme-text-muted) !important; }
+[class~="text-[#3a1519]"] { color: var(--theme-text) !important; }
+[class~="text-[#b3262d]"] { color: var(--theme-primary) !important; }
+[class*="border-[#b3262d]"] { border-color: var(--theme-primary) !important; }
+[class~="bg-[#fff1ef]"],
+[class~="bg-[#fff7e6]"],
+[class~="bg-[#fff7f5]"] { background-color: var(--theme-surface-muted) !important; }
 [class~="border-white/10"] { border-color: var(--theme-border) !important; }
 [class~="border-[#e2bd72]"],
 [class~="border-[#d6b975]"] { border-color: color-mix(in srgb, var(--theme-accent) 55%, transparent) !important; }

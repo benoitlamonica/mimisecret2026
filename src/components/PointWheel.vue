@@ -51,11 +51,11 @@ const emit = defineEmits<{
           v-for="segment in segments"
           :key="segment.index"
           :style="{ transform: `rotate(${segment.midpoint}deg) translateY(calc(-1 * var(--wheel-label-radius))) rotate(${-segment.midpoint}deg)` }"
-          class="pointer-events-none absolute left-1/2 top-1/2 flex w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center text-center text-[#3a1519]"
+          class="pointer-events-none absolute left-1/2 top-1/2 flex w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center text-center text-[#f1f7ff]"
         >
           <span class="font-display text-sm font-bold leading-tight shadow-sm">{{ segment.points }} pts</span>
         </div>
-        <div class="absolute left-1/2 top-1/2 h-8 w-8 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-[#b3262d] bg-white"></div>
+        <div class="absolute left-1/2 top-1/2 h-8 w-8 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-[#78c8f2] bg-[#f7fbff]"></div>
       </div>
     </div>
     <UiButton
